@@ -1,0 +1,13 @@
+{
+  "n_movies": 34290,
+  "n_terms": 108853,
+  "svd_components": 100,
+  "svd_explained_variance": 0.06599725037813187,
+  "high_dimensional": true,
+  "k": 5,
+  "n_query": 3000,
+  "genre_jaccard_text_neighbors": 0.4153471887111664,
+  "genre_jaccard_random_pairs": 0.17986780405044556,
+  "share_any_genre_text_neighbors": 0.7606,
+  "share_any_genre_random_pairs": 0.42213333333333336
+}

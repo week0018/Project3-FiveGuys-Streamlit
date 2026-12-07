@@ -1,0 +1,1001 @@
+query_movieId,query_title,source,rank,movieId,title,in_reference
+85025,"Eagle, The (2011)",reference,1,79796,Centurion (2010),True
+85025,"Eagle, The (2011)",reference,2,77866,Robin Hood (2010),True
+85025,"Eagle, The (2011)",reference,3,93766,Wrath of the Titans (2012),True
+85025,"Eagle, The (2011)",reference,4,90888,Immortals (2011),True
+85025,"Eagle, The (2011)",reference,5,90403,"Three Musketeers, The (2011)",True
+85025,"Eagle, The (2011)",reference,6,93363,John Carter (2012),True
+85025,"Eagle, The (2011)",reference,7,103315,Odd Thomas (2013),True
+85025,"Eagle, The (2011)",reference,8,83480,Season of the Witch (2011),True
+85025,"Eagle, The (2011)",reference,9,84395,"Rite, The (2011)",True
+85025,"Eagle, The (2011)",reference,10,76175,Clash of the Titans (2010),True
+85025,"Eagle, The (2011)",genre,1,3168,Easy Rider (1969),False
+85025,"Eagle, The (2011)",genre,2,1259,Stand by Me (1986),False
+85025,"Eagle, The (2011)",genre,3,35015,Duma (2005),False
+85025,"Eagle, The (2011)",genre,4,6311,"Other Side of Heaven, The (2001)",False
+85025,"Eagle, The (2011)",genre,5,1027,Robin Hood: Prince of Thieves (1991),False
+85025,"Eagle, The (2011)",genre,6,111778,Tracks (2013),False
+85025,"Eagle, The (2011)",genre,7,27180,Joan of Arc (1999),False
+85025,"Eagle, The (2011)",genre,8,7063,"Aguirre: The Wrath of God (Aguirre, der Zorn Gottes) (1972)",False
+85025,"Eagle, The (2011)",genre,9,25834,Captains Courageous (1937),False
+85025,"Eagle, The (2011)",genre,10,1419,Walkabout (1971),False
+85025,"Eagle, The (2011)",tag,1,96911,"Royal Affair, A (Kongelig affære, En) (2012)",False
+85025,"Eagle, The (2011)",tag,2,55274,Elizabeth: The Golden Age (2007),False
+85025,"Eagle, The (2011)",tag,3,79796,Centurion (2010),True
+85025,"Eagle, The (2011)",tag,4,1887,Almost Heroes (1998),False
+85025,"Eagle, The (2011)",tag,5,115824,Mr. Turner (2014),False
+85025,"Eagle, The (2011)",tag,6,3753,"Patriot, The (2000)",False
+85025,"Eagle, The (2011)",tag,7,4721,American Outlaws (2001),False
+85025,"Eagle, The (2011)",tag,8,6947,Master and Commander: The Far Side of the World (2003),False
+85025,"Eagle, The (2011)",tag,9,5965,"Duellists, The (1977)",False
+85025,"Eagle, The (2011)",tag,10,98154,Lincoln (2012),False
+85025,"Eagle, The (2011)",subtitle,1,79796,Centurion (2010),True
+85025,"Eagle, The (2011)",subtitle,2,2728,Spartacus (1960),False
+85025,"Eagle, The (2011)",subtitle,3,3578,Gladiator (2000),False
+85025,"Eagle, The (2011)",subtitle,4,46653,"300 Spartans, The (1962)",False
+85025,"Eagle, The (2011)",subtitle,5,7458,Troy (2004),False
+85025,"Eagle, The (2011)",subtitle,6,54686,"Last Legion, The (2007)",False
+85025,"Eagle, The (2011)",subtitle,7,51662,300 (2007),False
+85025,"Eagle, The (2011)",subtitle,8,26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),False
+85025,"Eagle, The (2011)",subtitle,9,4274,Cleopatra (1963),False
+85025,"Eagle, The (2011)",subtitle,10,1287,Ben-Hur (1959),False
+2322,Soldier (1998),reference,1,2808,Universal Soldier (1992),True
+2322,Soldier (1998),reference,2,1831,Lost in Space (1998),True
+2322,Soldier (1998),reference,3,504,No Escape (1994),True
+2322,Soldier (1998),reference,4,1591,Spawn (1997),True
+2322,Soldier (1998),reference,5,2393,Star Trek: Insurrection (1998),True
+2322,Soldier (1998),reference,6,1917,Armageddon (1998),True
+2322,Soldier (1998),reference,7,1876,Deep Impact (1998),True
+2322,Soldier (1998),reference,8,1676,Starship Troopers (1997),True
+2322,Soldier (1998),reference,9,849,Escape from L.A. (1996),True
+2322,Soldier (1998),reference,10,1690,Alien: Resurrection (1997),True
+2322,Soldier (1998),genre,1,85131,Battle: Los Angeles (2011),False
+2322,Soldier (1998),genre,2,27793,Starship Troopers 2: Hero of the Federation (2004),False
+2322,Soldier (1998),genre,3,26819,Fortress (1992),False
+2322,Soldier (1998),genre,4,2641,Superman II (1980),False
+2322,Soldier (1998),genre,5,2365,King Kong vs. Godzilla (Kingukongu tai Gojira) (1962),False
+2322,Soldier (1998),genre,6,3698,"Running Man, The (1987)",False
+2322,Soldier (1998),genre,7,60040,"Incredible Hulk, The (2008)",False
+2322,Soldier (1998),genre,8,80026,Tekken (2010),False
+2322,Soldier (1998),genre,9,4691,Def-Con 4 (1985),False
+2322,Soldier (1998),genre,10,2815,Iron Eagle (1986),False
+2322,Soldier (1998),tag,1,103727,"Colony, The (2013)",False
+2322,Soldier (1998),tag,2,108190,Divergent (2014),False
+2322,Soldier (1998),tag,3,110407,"Machine, The (2013)",False
+2322,Soldier (1998),tag,4,6790,Avalon (2001),False
+2322,Soldier (1998),tag,5,2531,Battle for the Planet of the Apes (1973),False
+2322,Soldier (1998),tag,6,130490,Insurgent (2015),False
+2322,Soldier (1998),tag,7,96596,Branded (2012),False
+2322,Soldier (1998),tag,8,114847,Autómata (Automata) (2014),False
+2322,Soldier (1998),tag,9,2530,Beneath the Planet of the Apes (1970),False
+2322,Soldier (1998),tag,10,8367,"Time of the Wolf, The (Le temps du loup) (2003)",False
+2322,Soldier (1998),subtitle,1,1676,Starship Troopers (1997),True
+2322,Soldier (1998),subtitle,2,106002,Ender's Game (2013),False
+2322,Soldier (1998),subtitle,3,393,Street Fighter (1994),False
+2322,Soldier (1998),subtitle,4,101076,G.I. Joe: Retaliation (2013),False
+2322,Soldier (1998),subtitle,5,5010,Black Hawk Down (2001),False
+2322,Soldier (1998),subtitle,6,27793,Starship Troopers 2: Hero of the Federation (2004),False
+2322,Soldier (1998),subtitle,7,5152,We Were Soldiers (2002),False
+2322,Soldier (1998),subtitle,8,6213,Tears of the Sun (2003),False
+2322,Soldier (1998),subtitle,9,34536,The Great Raid (2005),False
+2322,Soldier (1998),subtitle,10,110102,Captain America: The Winter Soldier (2014),False
+114007,Before I Go to Sleep (2014),reference,1,116397,Stonehearst Asylum (2014),True
+114007,Before I Go to Sleep (2014),reference,2,140525,Secret in Their Eyes (2015),True
+114007,Before I Go to Sleep (2014),reference,3,100383,Side Effects (2013),True
+114007,Before I Go to Sleep (2014),reference,4,51925,Premonition (2007),True
+114007,Before I Go to Sleep (2014),reference,5,98361,Byzantium (2012),True
+114007,Before I Go to Sleep (2014),reference,6,162730,The Whole Truth (2016),True
+114007,Before I Go to Sleep (2014),reference,7,140247,The Gift (2015),True
+114007,Before I Go to Sleep (2014),reference,8,162602,The Girl on the Train (2016),True
+114007,Before I Go to Sleep (2014),reference,9,146688,Solace (2015),True
+114007,Before I Go to Sleep (2014),reference,10,37727,Flightplan (2005),True
+114007,Before I Go to Sleep (2014),genre,1,3219,Pacific Heights (1990),False
+114007,Before I Go to Sleep (2014),genre,2,27773,Old Boy (2003),False
+114007,Before I Go to Sleep (2014),genre,3,74740,Fermat's Room (La habitación de Fermat) (2007),False
+114007,Before I Go to Sleep (2014),genre,4,335,Underneath (1995),False
+114007,Before I Go to Sleep (2014),genre,5,5712,Blow Out (1981),False
+114007,Before I Go to Sleep (2014),genre,6,4689,"Cat o' Nine Tails, The (Gatto a nove code, Il) (1971)",False
+114007,Before I Go to Sleep (2014),genre,7,6476,Shattered (1991),False
+114007,Before I Go to Sleep (2014),genre,8,104431,Enter Nowhere (2011),False
+114007,Before I Go to Sleep (2014),genre,9,103017,The Body (2012),False
+114007,Before I Go to Sleep (2014),genre,10,128592,The Boy Next Door (2015),False
+114007,Before I Go to Sleep (2014),tag,1,135288,Mr. Holmes (2015),False
+114007,Before I Go to Sleep (2014),tag,2,162602,The Girl on the Train (2016),True
+114007,Before I Go to Sleep (2014),tag,3,68554,Angels & Demons (2009),False
+114007,Before I Go to Sleep (2014),tag,4,6476,Shattered (1991),False
+114007,Before I Go to Sleep (2014),tag,5,90600,Headhunters (Hodejegerne) (2011),False
+114007,Before I Go to Sleep (2014),tag,6,74545,"Ghost Writer, The (2010)",False
+114007,Before I Go to Sleep (2014),tag,7,5527,Possession (2002),False
+114007,Before I Go to Sleep (2014),tag,8,4238,Along Came a Spider (2001),False
+114007,Before I Go to Sleep (2014),tag,9,112556,Gone Girl (2014),False
+114007,Before I Go to Sleep (2014),tag,10,145384,The Absent One (2014),False
+114007,Before I Go to Sleep (2014),subtitle,1,4978,Lantana (2001),False
+114007,Before I Go to Sleep (2014),subtitle,2,80844,Lake Mungo (2008),False
+114007,Before I Go to Sleep (2014),subtitle,3,82589,Mother and Child (2009),False
+114007,Before I Go to Sleep (2014),subtitle,4,54274,I Know Who Killed Me (2007),False
+114007,Before I Go to Sleep (2014),subtitle,5,70301,Obsessed (2009),False
+114007,Before I Go to Sleep (2014),subtitle,6,36276,Hidden (a.k.a. Cache) (Caché) (2005),False
+114007,Before I Go to Sleep (2014),subtitle,7,132128,Faults (2015),False
+114007,Before I Go to Sleep (2014),subtitle,8,5127,Dragonfly (2002),False
+114007,Before I Go to Sleep (2014),subtitle,9,52967,Away from Her (2006),False
+114007,Before I Go to Sleep (2014),subtitle,10,26303,Sisters (1973),False
+594,Snow White and the Seven Dwarfs (1937),reference,1,596,Pinocchio (1940),True
+594,Snow White and the Seven Dwarfs (1937),reference,2,595,Beauty and the Beast (1991),True
+594,Snow White and the Seven Dwarfs (1937),reference,3,1022,Cinderella (1950),True
+594,Snow White and the Seven Dwarfs (1937),reference,4,1029,Dumbo (1941),True
+594,Snow White and the Seven Dwarfs (1937),reference,5,588,Aladdin (1992),True
+594,Snow White and the Seven Dwarfs (1937),reference,6,364,"Lion King, The (1994)",True
+594,Snow White and the Seven Dwarfs (1937),reference,7,362,"Jungle Book, The (1994)",True
+594,Snow White and the Seven Dwarfs (1937),reference,8,616,"Aristocats, The (1970)",True
+594,Snow White and the Seven Dwarfs (1937),reference,9,1028,Mary Poppins (1964),True
+594,Snow White and the Seven Dwarfs (1937),reference,10,34,Babe (1995),True
+594,Snow White and the Seven Dwarfs (1937),genre,1,551,"Nightmare Before Christmas, The (1993)",False
+594,Snow White and the Seven Dwarfs (1937),genre,2,596,Pinocchio (1940),True
+594,Snow White and the Seven Dwarfs (1937),genre,3,1025,"Sword in the Stone, The (1963)",False
+594,Snow White and the Seven Dwarfs (1937),genre,4,5971,My Neighbor Totoro (Tonari no Totoro) (1988),False
+594,Snow White and the Seven Dwarfs (1937),genre,5,2087,Peter Pan (1953),False
+594,Snow White and the Seven Dwarfs (1937),genre,6,1029,Dumbo (1941),True
+594,Snow White and the Seven Dwarfs (1937),genre,7,1688,Anastasia (1997),False
+594,Snow White and the Seven Dwarfs (1937),genre,8,1032,Alice in Wonderland (1951),False
+594,Snow White and the Seven Dwarfs (1937),genre,9,2800,Little Nemo: Adventures in Slumberland (1992),False
+594,Snow White and the Seven Dwarfs (1937),genre,10,26662,Kiki's Delivery Service (Majo no takkyûbin) (1989),False
+594,Snow White and the Seven Dwarfs (1937),tag,1,1025,"Sword in the Stone, The (1963)",False
+594,Snow White and the Seven Dwarfs (1937),tag,2,1022,Cinderella (1950),True
+594,Snow White and the Seven Dwarfs (1937),tag,3,596,Pinocchio (1940),True
+594,Snow White and the Seven Dwarfs (1937),tag,4,2096,Sleeping Beauty (1959),False
+594,Snow White and the Seven Dwarfs (1937),tag,5,2081,"Little Mermaid, The (1989)",False
+594,Snow White and the Seven Dwarfs (1937),tag,6,72737,"Princess and the Frog, The (2009)",False
+594,Snow White and the Seven Dwarfs (1937),tag,7,106696,Frozen (2013),False
+594,Snow White and the Seven Dwarfs (1937),tag,8,595,Beauty and the Beast (1991),True
+594,Snow White and the Seven Dwarfs (1937),tag,9,81847,Tangled (2010),False
+594,Snow White and the Seven Dwarfs (1937),tag,10,1029,Dumbo (1941),True
+594,Snow White and the Seven Dwarfs (1937),subtitle,1,72737,"Princess and the Frog, The (2009)",False
+594,Snow White and the Seven Dwarfs (1937),subtitle,2,2096,Sleeping Beauty (1959),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,3,8360,Shrek 2 (2004),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,4,919,"Wizard of Oz, The (1939)",False
+594,Snow White and the Seven Dwarfs (1937),subtitle,5,4306,Shrek (2001),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,6,2876,Thumbelina (1994),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,7,118997,Into the Woods (2014),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,8,53121,Shrek the Third (2007),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,9,165141,Trolls (2016),False
+594,Snow White and the Seven Dwarfs (1937),subtitle,10,56152,Enchanted (2007),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,1,114494,Who Am I (Kein System Ist Sicher) (2014),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,2,104211,We're the Millers (2013),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,3,85367,Just Go with It (2011),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,4,32460,Knockin' on Heaven's Door (1997),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,5,143969,Er ist wieder da (2015),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,6,90430,Carnage (2011),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,7,102407,"Great Gatsby, The (2013)",True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,8,62644,"Wave, The (Welle, Die) (2008)",True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,9,102903,Now You See Me (2013),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",reference,10,90405,In Time (2011),True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,1,178613,Dave Chappelle: Killin' Them Softly (2000),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,2,69,Friday (1995),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,3,8528,Dodgeball: A True Underdog Story (2004),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,4,55830,Be Kind Rewind (2008),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,5,4214,Revenge of the Nerds (1984),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,6,4276,Lost in America (1985),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,7,55292,"Comebacks, The (2007)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,8,54503,Superbad (2007),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,9,54934,"Brothers Solomon, The (2007)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",genre,10,55020,"Ten, The (2007)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,1,89356,Chinese Take-Out (Chinese Take-Away) (Un cuento chino) (2011),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,2,171881,Mindhorn (2017),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,3,7004,Kindergarten Cop (1990),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,4,2195,Dirty Work (1998),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,5,3712,Soapdish (1991),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,6,93422,Starbuck (2011),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,7,3646,Big Momma's House (2000),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,8,118085,"Welcome, or No Trespassing (1964)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,9,37384,Waiting... (2005),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",tag,10,637,Sgt. Bilko (1996),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,1,54281,Charlie Bartlett (2007),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,2,3616,Loser (2000),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,3,5080,Slackers (2002),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,4,62644,"Wave, The (Welle, Die) (2008)",True
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,5,34540,Pretty Persuasion (2005),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,6,1968,"Breakfast Club, The (1985)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,7,7451,Mean Girls (2004),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,8,112767,Premature (2014),False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,9,58554,"Class, The (Klass) (2007)",False
+107565,"Fuck You, Goethe (Fack Ju Göhte) (2013)",subtitle,10,80549,Easy A (2010),False
+1483,Crash (1996),reference,1,6774,Videodrome (1983),True
+1483,Crash (1996),reference,2,2551,Dead Ringers (1988),True
+1483,Crash (1996),reference,3,1464,Lost Highway (1997),True
+1483,Crash (1996),reference,4,851,Basquiat (1996),True
+1483,Crash (1996),reference,5,7123,Naked Lunch (1991),True
+1483,Crash (1996),reference,6,866,Bound (1996),True
+1483,Crash (1996),reference,7,2076,Blue Velvet (1986),True
+1483,Crash (1996),reference,8,714,Dead Man (1995),True
+1483,Crash (1996),reference,9,6748,"Brood, The (1979)",True
+1483,Crash (1996),reference,10,1354,Breaking the Waves (1996),True
+1483,Crash (1996),genre,1,69904,Open Water 2: Adrift (2006),False
+1483,Crash (1996),genre,2,160954,Nerve (2016),False
+1483,Crash (1996),genre,3,52458,Disturbia (2007),False
+1483,Crash (1996),genre,4,164931,The Siege of Jadotville (2016),False
+1483,Crash (1996),genre,5,46572,Edmond (2005),False
+1483,Crash (1996),genre,6,51847,Right at Your Door (2006),False
+1483,Crash (1996),genre,7,81591,Black Swan (2010),False
+1483,Crash (1996),genre,8,143367,Silence (2016),False
+1483,Crash (1996),genre,9,3755,"Perfect Storm, The (2000)",False
+1483,Crash (1996),genre,10,3518,"End of Violence, The (1997)",False
+1483,Crash (1996),tag,1,108727,Nymphomaniac: Volume I (2013),False
+1483,Crash (1996),tag,2,495,In the Realm of the Senses (Ai no corrida) (1976),False
+1483,Crash (1996),tag,3,108981,Nymphomaniac: Volume II (2013),False
+1483,Crash (1996),tag,4,2862,Caligula (1979),False
+1483,Crash (1996),tag,5,5984,"Story of O, The (Histoire d'O) (1975)",False
+1483,Crash (1996),tag,6,4872,Intimacy (2000),False
+1483,Crash (1996),tag,7,5346,Wild Orchid (1990),False
+1483,Crash (1996),tag,8,5617,Secretary (2002),False
+1483,Crash (1996),tag,9,1092,Basic Instinct (1992),False
+1483,Crash (1996),tag,10,26317,Emmanuelle (1974),False
+1483,Crash (1996),subtitle,1,1100,Days of Thunder (1990),False
+1483,Crash (1996),subtitle,2,4396,"Cannonball Run, The (1981)",False
+1483,Crash (1996),subtitle,3,4520,License to Drive (1988),False
+1483,Crash (1996),subtitle,4,109850,Need for Speed (2014),False
+1483,Crash (1996),subtitle,5,87876,Cars 2 (2011),False
+1483,Crash (1996),subtitle,6,61248,Death Race (2008),False
+1483,Crash (1996),subtitle,7,4728,Rat Race (2001),False
+1483,Crash (1996),subtitle,8,104913,Rush (2013),False
+1483,Crash (1996),subtitle,9,6398,Le Mans (1971),False
+1483,Crash (1996),subtitle,10,85774,Senna (2010),False
+1321,"American Werewolf in London, An (1981)",reference,1,1347,"Nightmare on Elm Street, A (1984)",True
+1321,"American Werewolf in London, An (1981)",reference,2,1994,Poltergeist (1982),True
+1321,"American Werewolf in London, An (1981)",reference,3,1130,"Howling, The (1980)",True
+1321,"American Werewolf in London, An (1981)",reference,4,1350,"Omen, The (1976)",True
+1321,"American Werewolf in London, An (1981)",reference,5,1982,Halloween (1978),True
+1321,"American Werewolf in London, An (1981)",reference,6,1345,Carrie (1976),True
+1321,"American Werewolf in London, An (1981)",reference,7,1261,Evil Dead II (Dead by Dawn) (1987),True
+1321,"American Werewolf in London, An (1981)",reference,8,2455,"Fly, The (1986)",True
+1321,"American Werewolf in London, An (1981)",reference,9,1387,Jaws (1975),True
+1321,"American Werewolf in London, An (1981)",reference,10,1997,"Exorcist, The (1973)",True
+1321,"American Werewolf in London, An (1981)",genre,1,4128,"Lost Boys, The (1987)",False
+1321,"American Werewolf in London, An (1981)",genre,2,1993,Child's Play 3 (1991),False
+1321,"American Werewolf in London, An (1981)",genre,3,3830,Psycho Beach Party (2000),False
+1321,"American Werewolf in London, An (1981)",genre,4,155832,Yoga Hosers (2015),False
+1321,"American Werewolf in London, An (1981)",genre,5,2315,Bride of Chucky (Child's Play 4) (1998),False
+1321,"American Werewolf in London, An (1981)",genre,6,54910,Behind the Mask: The Rise of Leslie Vernon (2006),False
+1321,"American Werewolf in London, An (1981)",genre,7,2867,Fright Night (1985),False
+1321,"American Werewolf in London, An (1981)",genre,8,183,Mute Witness (1994),False
+1321,"American Werewolf in London, An (1981)",genre,9,53468,Fido (2006),False
+1321,"American Werewolf in London, An (1981)",genre,10,71500,Trick 'r Treat (2007),False
+1321,"American Werewolf in London, An (1981)",tag,1,5833,Dog Soldiers (2002),False
+1321,"American Werewolf in London, An (1981)",tag,2,2654,"Wolf Man, The (1941)",False
+1321,"American Werewolf in London, An (1981)",tag,3,382,Wolf (1994),False
+1321,"American Werewolf in London, An (1981)",tag,4,4514,Howling IV: The Original Nightmare (1988),False
+1321,"American Werewolf in London, An (1981)",tag,5,5797,"Company of Wolves, The (1984)",False
+1321,"American Werewolf in London, An (1981)",tag,6,1168,Bad Moon (1996),False
+1321,"American Werewolf in London, An (1981)",tag,7,27778,Ginger Snaps Back: The Beginning (2004),False
+1321,"American Werewolf in London, An (1981)",tag,8,2651,Frankenstein Meets the Wolf Man (1943),False
+1321,"American Werewolf in London, An (1981)",tag,9,50796,Blood and Chocolate (2007),False
+1321,"American Werewolf in London, An (1981)",tag,10,2655,Howling II: Your Sister Is a Werewolf (1985),False
+1321,"American Werewolf in London, An (1981)",subtitle,1,2654,"Wolf Man, The (1941)",False
+1321,"American Werewolf in London, An (1981)",subtitle,2,2657,"Rocky Horror Picture Show, The (1975)",False
+1321,"American Werewolf in London, An (1981)",subtitle,3,3932,"Invisible Man, The (1933)",False
+1321,"American Werewolf in London, An (1981)",subtitle,4,8967,Seed of Chucky (Child's Play 5) (2004),False
+1321,"American Werewolf in London, An (1981)",subtitle,5,799,"Frighteners, The (1996)",False
+1321,"American Werewolf in London, An (1981)",subtitle,6,98585,Hitchcock (2012),False
+1321,"American Werewolf in London, An (1981)",subtitle,7,5630,Red Dragon (2002),False
+1321,"American Werewolf in London, An (1981)",subtitle,8,72407,"Twilight Saga: New Moon, The (2009)",False
+1321,"American Werewolf in London, An (1981)",subtitle,9,2648,Frankenstein (1931),False
+1321,"American Werewolf in London, An (1981)",subtitle,10,2644,Dracula (1931),False
+3451,Guess Who's Coming to Dinner (1967),reference,1,3296,To Sir with Love (1967),True
+3451,Guess Who's Coming to Dinner (1967),reference,2,3507,"Odd Couple, The (1968)",True
+3451,Guess Who's Coming to Dinner (1967),reference,3,1950,In the Heat of the Night (1967),True
+3451,Guess Who's Coming to Dinner (1967),reference,4,4187,Lilies of the Field (1963),True
+3451,Guess Who's Coming to Dinner (1967),reference,5,3363,American Graffiti (1973),True
+3451,Guess Who's Coming to Dinner (1967),reference,6,3035,Mister Roberts (1955),True
+3451,Guess Who's Coming to Dinner (1967),reference,7,3469,Inherit the Wind (1960),True
+3451,Guess Who's Coming to Dinner (1967),reference,8,3350,"Raisin in the Sun, A (1961)",True
+3451,Guess Who's Coming to Dinner (1967),reference,9,1207,To Kill a Mockingbird (1962),True
+3451,Guess Who's Coming to Dinner (1967),reference,10,1962,Driving Miss Daisy (1989),True
+3451,Guess Who's Coming to Dinner (1967),genre,1,61937,Sawdust and Tinsel (Gycklarnas afton) (1953),False
+3451,Guess Who's Coming to Dinner (1967),genre,2,7949,"Yakuza, The (1975)",False
+3451,Guess Who's Coming to Dinner (1967),genre,3,7959,"Trip, The (1967)",False
+3451,Guess Who's Coming to Dinner (1967),genre,4,57183,Like Stars on Earth (Taare Zameen Par) (2007),False
+3451,Guess Who's Coming to Dinner (1967),genre,5,971,Cat on a Hot Tin Roof (1958),False
+3451,Guess Who's Coming to Dinner (1967),genre,6,26770,Diggstown (1992),False
+3451,Guess Who's Coming to Dinner (1967),genre,7,89480,Sleeping Beauty (2011),False
+3451,Guess Who's Coming to Dinner (1967),genre,8,89118,"Skin I Live In, The (La piel que habito) (2011)",False
+3451,Guess Who's Coming to Dinner (1967),genre,9,56885,"Great Debaters, The (2007)",False
+3451,Guess Who's Coming to Dinner (1967),genre,10,31930,Masculin Féminin (1966),False
+3451,Guess Who's Coming to Dinner (1967),tag,1,3341,Born Yesterday (1950),False
+3451,Guess Who's Coming to Dinner (1967),tag,2,26237,Zabriskie Point (1970),False
+3451,Guess Who's Coming to Dinner (1967),tag,3,3475,"Place in the Sun, A (1951)",False
+3451,Guess Who's Coming to Dinner (1967),tag,4,1054,Get on the Bus (1996),False
+3451,Guess Who's Coming to Dinner (1967),tag,5,8094,Bad Day at Black Rock (1955),False
+3451,Guess Who's Coming to Dinner (1967),tag,6,4998,"Defiant Ones, The (1958)",False
+3451,Guess Who's Coming to Dinner (1967),tag,7,948,Giant (1956),False
+3451,Guess Who's Coming to Dinner (1967),tag,8,1207,To Kill a Mockingbird (1962),True
+3451,Guess Who's Coming to Dinner (1967),tag,9,3111,Places in the Heart (1984),False
+3451,Guess Who's Coming to Dinner (1967),tag,10,8695,"Bachelor and the Bobby-Soxer, The (1947)",False
+3451,Guess Who's Coming to Dinner (1967),subtitle,1,5812,Far from Heaven (2002),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,2,25850,Holiday (1938),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,3,4796,"Grass Is Greener, The (1960)",False
+3451,Guess Who's Coming to Dinner (1967),subtitle,4,4920,"Now, Voyager (1942)",False
+3451,Guess Who's Coming to Dinner (1967),subtitle,5,2176,Rope (1948),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,6,4419,All That Heaven Allows (1955),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,7,25952,"Letter to Three Wives, A (1949)",False
+3451,Guess Who's Coming to Dinner (1967),subtitle,8,4798,Indiscreet (1958),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,9,7082,That Touch of Mink (1962),False
+3451,Guess Who's Coming to Dinner (1967),subtitle,10,2340,Meet Joe Black (1998),False
+3424,Do the Right Thing (1989),reference,1,2289,"Player, The (1992)",True
+3424,Do the Right Thing (1989),reference,2,2973,Crimes and Misdemeanors (1989),True
+3424,Do the Right Thing (1989),reference,3,2064,Roger & Me (1989),True
+3424,Do the Right Thing (1989),reference,4,3362,Dog Day Afternoon (1975),True
+3424,Do the Right Thing (1989),reference,5,3246,Malcolm X (1992),True
+3424,Do the Right Thing (1989),reference,6,1228,Raging Bull (1980),True
+3424,Do the Right Thing (1989),reference,7,3683,Blood Simple (1984),True
+3424,Do the Right Thing (1989),reference,8,3504,Network (1976),True
+3424,Do the Right Thing (1989),reference,9,1230,Annie Hall (1977),True
+3424,Do the Right Thing (1989),reference,10,1288,This Is Spinal Tap (1984),True
+3424,Do the Right Thing (1989),genre,1,166149,A United Kingdom (2016),False
+3424,Do the Right Thing (1989),genre,2,1880,Lawn Dogs (1997),False
+3424,Do the Right Thing (1989),genre,3,106983,Young & Beautiful (2013),False
+3424,Do the Right Thing (1989),genre,4,949,East of Eden (1955),False
+3424,Do the Right Thing (1989),genre,5,101070,Wadjda (2012),False
+3424,Do the Right Thing (1989),genre,6,99117,This Is 40 (2012),False
+3424,Do the Right Thing (1989),genre,7,62,Mr. Holland's Opus (1995),False
+3424,Do the Right Thing (1989),genre,8,2188,54 (1998),False
+3424,Do the Right Thing (1989),genre,9,164899,Blue Jay (2016),False
+3424,Do the Right Thing (1989),genre,10,90645,Anonymous (2011),False
+3424,Do the Right Thing (1989),tag,1,1054,Get on the Bus (1996),False
+3424,Do the Right Thing (1989),tag,2,26472,"Norte, El (1984)",False
+3424,Do the Right Thing (1989),tag,3,3943,Bamboozled (2000),False
+3424,Do the Right Thing (1989),tag,4,2284,Bandit Queen (1994),False
+3424,Do the Right Thing (1989),tag,5,6022,American Me (1992),False
+3424,Do the Right Thing (1989),tag,6,7272,Super Fly (Superfly) (1972),False
+3424,Do the Right Thing (1989),tag,7,8602,Shadows (1959),False
+3424,Do the Right Thing (1989),tag,8,3090,Matewan (1987),False
+3424,Do the Right Thing (1989),tag,9,3350,"Raisin in the Sun, A (1961)",False
+3424,Do the Right Thing (1989),tag,10,97,"Hate (Haine, La) (1995)",False
+3424,Do the Right Thing (1989),subtitle,1,65810,Notorious (2009),False
+3424,Do the Right Thing (1989),subtitle,2,7126,"Killing of a Chinese Bookie, The (1976)",False
+3424,Do the Right Thing (1989),subtitle,3,1456,"Pest, The (1997)",False
+3424,Do the Right Thing (1989),subtitle,4,3925,Stranger Than Paradise (1984),False
+3424,Do the Right Thing (1989),subtitle,5,31700,Because of Winn-Dixie (2005),False
+3424,Do the Right Thing (1989),subtitle,6,3717,Gone in 60 Seconds (2000),False
+3424,Do the Right Thing (1989),subtitle,7,3477,Empire Records (1995),False
+3424,Do the Right Thing (1989),subtitle,8,2552,My Boyfriend's Back (1993),False
+3424,Do the Right Thing (1989),subtitle,9,6953,21 Grams (2003),False
+3424,Do the Right Thing (1989),subtitle,10,3039,Trading Places (1983),False
+26488,"Star Chamber, The (1983)",reference,1,6809,Tightrope (1984),True
+26488,"Star Chamber, The (1983)",reference,2,5707,Absence of Malice (1981),True
+26488,"Star Chamber, The (1983)",reference,3,7039,Thunderheart (1992),True
+26488,"Star Chamber, The (1983)",reference,4,4572,Black Rain (1989),True
+26488,"Star Chamber, The (1983)",reference,5,4332,Suspect (1987),True
+26488,"Star Chamber, The (1983)",reference,6,7040,To Live and Die in L.A. (1985),True
+26488,"Star Chamber, The (1983)",reference,7,8501,"Hitcher, The (1986)",True
+26488,"Star Chamber, The (1983)",reference,8,7791,Internal Affairs (1990),True
+26488,"Star Chamber, The (1983)",reference,9,8016,"Getaway, The (1972)",True
+26488,"Star Chamber, The (1983)",reference,10,4210,Manhunter (1986),True
+26488,"Star Chamber, The (1983)",genre,1,37733,"History of Violence, A (2005)",False
+26488,"Star Chamber, The (1983)",genre,2,293,Léon: The Professional (a.k.a. The Professional) (Léon) (1994),False
+26488,"Star Chamber, The (1983)",genre,3,3682,Magnum Force (1973),False
+26488,"Star Chamber, The (1983)",genre,4,2881,Double Jeopardy (1999),False
+26488,"Star Chamber, The (1983)",genre,5,59369,Taken (2008),False
+26488,"Star Chamber, The (1983)",genre,6,1589,Cop Land (1997),False
+26488,"Star Chamber, The (1983)",genre,7,128488,Wild Card (2015),False
+26488,"Star Chamber, The (1983)",genre,8,3256,Patriot Games (1992),False
+26488,"Star Chamber, The (1983)",genre,9,2540,"Corruptor, The (1999)",False
+26488,"Star Chamber, The (1983)",genre,10,50944,S.P.L.: Kill Zone (Saat po long) (2005),False
+26488,"Star Chamber, The (1983)",tag,1,6800,Cobra (1986),False
+26488,"Star Chamber, The (1983)",tag,2,3197,"Presidio, The (1988)",False
+26488,"Star Chamber, The (1983)",tag,3,3214,American Flyers (1985),False
+26488,"Star Chamber, The (1983)",tag,4,7035,Streets of Fire (1984),False
+26488,"Star Chamber, The (1983)",tag,5,6413,"Electric Horseman, The (1979)",False
+26488,"Star Chamber, The (1983)",tag,6,3055,Felicia's Journey (1999),False
+26488,"Star Chamber, The (1983)",tag,7,3029,Nighthawks (1981),False
+26488,"Star Chamber, The (1983)",tag,8,2147,"Clan of the Cave Bear, The (1986)",False
+26488,"Star Chamber, The (1983)",tag,9,3895,"Watcher, The (2000)",False
+26488,"Star Chamber, The (1983)",tag,10,1661,Switchback (1997),False
+26488,"Star Chamber, The (1983)",subtitle,1,1189,"Thin Blue Line, The (1988)",False
+26488,"Star Chamber, The (1983)",subtitle,2,73089,Beyond a Reasonable Doubt (2009),False
+26488,"Star Chamber, The (1983)",subtitle,3,7018,Presumed Innocent (1990),False
+26488,"Star Chamber, The (1983)",subtitle,4,52604,Fracture (2007),False
+26488,"Star Chamber, The (1983)",subtitle,5,5642,"Onion Field, The (1979)",False
+26488,"Star Chamber, The (1983)",subtitle,6,628,Primal Fear (1996),False
+26488,"Star Chamber, The (1983)",subtitle,7,6168,10 to Midnight (1983),False
+26488,"Star Chamber, The (1983)",subtitle,8,2302,My Cousin Vinny (1992),False
+26488,"Star Chamber, The (1983)",subtitle,9,3420,...And Justice for All (1979),False
+26488,"Star Chamber, The (1983)",subtitle,10,4086,"Big Easy, The (1987)",False
+1030,Pete's Dragon (1977),reference,1,1031,Bedknobs and Broomsticks (1971),True
+1030,Pete's Dragon (1977),reference,2,1009,Escape to Witch Mountain (1975),True
+1030,Pete's Dragon (1977),reference,3,1011,Herbie Rides Again (1974),True
+1030,Pete's Dragon (1977),reference,4,1025,"Sword in the Stone, The (1963)",True
+1030,Pete's Dragon (1977),reference,5,2090,"Rescuers, The (1977)",True
+1030,Pete's Dragon (1977),reference,6,1022,Cinderella (1950),True
+1030,Pete's Dragon (1977),reference,7,1033,"Fox and the Hound, The (1981)",True
+1030,Pete's Dragon (1977),reference,8,1029,Dumbo (1941),True
+1030,Pete's Dragon (1977),reference,9,1028,Mary Poppins (1964),True
+1030,Pete's Dragon (1977),reference,10,1010,"Love Bug, The (1969)",True
+1030,Pete's Dragon (1977),genre,1,2099,Song of the South (1946),False
+1030,Pete's Dragon (1977),genre,2,2142,"American Tail: Fievel Goes West, An (1991)",False
+1030,Pete's Dragon (1977),genre,3,661,James and the Giant Peach (1996),False
+1030,Pete's Dragon (1977),genre,4,73854,"Rudolph, the Red-Nosed Reindeer (1964)",False
+1030,Pete's Dragon (1977),genre,5,1032,Alice in Wonderland (1951),False
+1030,Pete's Dragon (1977),genre,6,1881,Quest for Camelot (1998),False
+1030,Pete's Dragon (1977),genre,7,1688,Anastasia (1997),False
+1030,Pete's Dragon (1977),genre,8,1566,Hercules (1997),False
+1030,Pete's Dragon (1977),genre,9,709,Oliver & Company (1988),False
+1030,Pete's Dragon (1977),genre,10,3034,Robin Hood (1973),False
+1030,Pete's Dragon (1977),tag,1,1025,"Sword in the Stone, The (1963)",True
+1030,Pete's Dragon (1977),tag,2,596,Pinocchio (1940),False
+1030,Pete's Dragon (1977),tag,3,2081,"Little Mermaid, The (1989)",False
+1030,Pete's Dragon (1977),tag,4,72737,"Princess and the Frog, The (2009)",False
+1030,Pete's Dragon (1977),tag,5,1029,Dumbo (1941),True
+1030,Pete's Dragon (1977),tag,6,588,Aladdin (1992),False
+1030,Pete's Dragon (1977),tag,7,3034,Robin Hood (1973),False
+1030,Pete's Dragon (1977),tag,8,3775,Make Mine Music (1946),False
+1030,Pete's Dragon (1977),tag,9,595,Beauty and the Beast (1991),False
+1030,Pete's Dragon (1977),tag,10,48,Pocahontas (1995),False
+1030,Pete's Dragon (1977),subtitle,1,661,James and the Giant Peach (1996),False
+1030,Pete's Dragon (1977),subtitle,2,2355,"Bug's Life, A (1998)",False
+1030,Pete's Dragon (1977),subtitle,3,2088,Popeye (1980),False
+1030,Pete's Dragon (1977),subtitle,4,6297,Holes (2003),False
+1030,Pete's Dragon (1977),subtitle,5,6316,"Wiz, The (1978)",False
+1030,Pete's Dragon (1977),subtitle,6,2097,Something Wicked This Way Comes (1983),False
+1030,Pete's Dragon (1977),subtitle,7,45028,"Prairie Home Companion, A (2006)",False
+1030,Pete's Dragon (1977),subtitle,8,208,Waterworld (1995),False
+1030,Pete's Dragon (1977),subtitle,9,4104,Ernest Goes to Camp (1987),False
+1030,Pete's Dragon (1977),subtitle,10,157340,The Angry Birds Movie (2016),False
+155581,Pee-wee's Big Holiday (2016),reference,1,66509,Funny People (2009),True
+155581,Pee-wee's Big Holiday (2016),reference,2,136598,Vacation (2015),True
+155581,Pee-wee's Big Holiday (2016),reference,3,3608,Pee-wee's Big Adventure (1985),True
+155581,Pee-wee's Big Holiday (2016),reference,4,53894,Sicko (2007),True
+155581,Pee-wee's Big Holiday (2016),reference,5,4553,They Live (1988),True
+155581,Pee-wee's Big Holiday (2016),reference,6,102123,This Is the End (2013),True
+155581,Pee-wee's Big Holiday (2016),reference,7,96737,Dredd (2012),True
+155581,Pee-wee's Big Holiday (2016),reference,8,105197,Nebraska (2013),True
+155581,Pee-wee's Big Holiday (2016),reference,9,86833,Bridesmaids (2011),True
+155581,Pee-wee's Big Holiday (2016),reference,10,67734,Adventureland (2009),True
+155581,Pee-wee's Big Holiday (2016),genre,1,7308,King Solomon's Mines (1985),False
+155581,Pee-wee's Big Holiday (2016),genre,2,3752,"Me, Myself & Irene (2000)",False
+155581,Pee-wee's Big Holiday (2016),genre,3,2150,"Gods Must Be Crazy, The (1980)",False
+155581,Pee-wee's Big Holiday (2016),genre,4,136598,Vacation (2015),True
+155581,Pee-wee's Big Holiday (2016),genre,5,7317,EuroTrip (2004),False
+155581,Pee-wee's Big Holiday (2016),genre,6,105254,Crystal Fairy & the Magical Cactus and 2012 (2013),False
+155581,Pee-wee's Big Holiday (2016),genre,7,4704,Hatari! (1962),False
+155581,Pee-wee's Big Holiday (2016),genre,8,97665,Asterix & Obelix: God Save Britannia (Astérix et Obélix: Au service de Sa Majesté) (2012),False
+155581,Pee-wee's Big Holiday (2016),genre,9,2265,Nothing But Trouble (1991),False
+155581,Pee-wee's Big Holiday (2016),genre,10,27423,"O Auto da Compadecida (Dog's Will, A) (2000)",False
+155581,Pee-wee's Big Holiday (2016),tag,1,4158,Monkeybone (2001),False
+155581,Pee-wee's Big Holiday (2016),tag,2,4255,Freddy Got Fingered (2001),False
+155581,Pee-wee's Big Holiday (2016),tag,3,86233,New Kids Turbo (2010),False
+155581,Pee-wee's Big Holiday (2016),tag,4,7353,Clifford (1994),False
+155581,Pee-wee's Big Holiday (2016),tag,5,48678,Feast (2005),False
+155581,Pee-wee's Big Holiday (2016),tag,6,93980,"Three Stooges, The (2012)",False
+155581,Pee-wee's Big Holiday (2016),tag,7,99437,John Dies at the End (2012),False
+155581,Pee-wee's Big Holiday (2016),tag,8,105801,Escape From Tomorrow (2013),False
+155581,Pee-wee's Big Holiday (2016),tag,9,99030,Wrong (2012),False
+155581,Pee-wee's Big Holiday (2016),tag,10,54768,Daddy Day Camp (2007),False
+155581,Pee-wee's Big Holiday (2016),subtitle,1,65088,Bedtime Stories (2008),False
+155581,Pee-wee's Big Holiday (2016),subtitle,2,87483,Mr. Popper's Penguins (2011),False
+155581,Pee-wee's Big Holiday (2016),subtitle,3,2265,Nothing But Trouble (1991),False
+155581,Pee-wee's Big Holiday (2016),subtitle,4,79572,Ramona and Beezus (2010),False
+155581,Pee-wee's Big Holiday (2016),subtitle,5,4477,Big Top Pee-Wee (1988),False
+155581,Pee-wee's Big Holiday (2016),subtitle,6,157340,The Angry Birds Movie (2016),False
+155581,Pee-wee's Big Holiday (2016),subtitle,7,7448,Envy (2004),False
+155581,Pee-wee's Big Holiday (2016),subtitle,8,231,Dumb & Dumber (Dumb and Dumber) (1994),False
+155581,Pee-wee's Big Holiday (2016),subtitle,9,3911,Best in Show (2000),False
+155581,Pee-wee's Big Holiday (2016),subtitle,10,90890,Jack and Jill (2011),False
+4605,How to Get Ahead in Advertising (1989),reference,1,1202,Withnail & I (1987),True
+4605,How to Get Ahead in Advertising (1989),reference,2,3680,"Decline of Western Civilization Part II: The Metal Years, The (1988)",True
+4605,How to Get Ahead in Advertising (1989),reference,3,4218,River's Edge (1986),True
+4605,How to Get Ahead in Advertising (1989),reference,4,4633,Parents (1989),True
+4605,How to Get Ahead in Advertising (1989),reference,5,3608,Pee-wee's Big Adventure (1985),True
+4605,How to Get Ahead in Advertising (1989),reference,6,5940,Eating Raoul (1982),True
+4605,How to Get Ahead in Advertising (1989),reference,7,3814,Love and Death (1975),True
+4605,How to Get Ahead in Advertising (1989),reference,8,4410,Something Wild (1986),True
+4605,How to Get Ahead in Advertising (1989),reference,9,4181,Tapeheads (1988),True
+4605,How to Get Ahead in Advertising (1989),reference,10,4467,"Adventures of Baron Munchausen, The (1988)",True
+4605,How to Get Ahead in Advertising (1989),genre,1,598,Window to Paris (Okno v Parizh) (1994),False
+4605,How to Get Ahead in Advertising (1989),genre,2,2253,Toys (1992),False
+4605,How to Get Ahead in Advertising (1989),genre,3,103085,Rapture-Palooza (2013),False
+4605,How to Get Ahead in Advertising (1989),genre,4,1126,Drop Dead Fred (1991),False
+4605,How to Get Ahead in Advertising (1989),genre,5,1278,Young Frankenstein (1974),False
+4605,How to Get Ahead in Advertising (1989),genre,6,3466,Heart and Souls (1993),False
+4605,How to Get Ahead in Advertising (1989),genre,7,30883,Fat Albert (2004),False
+4605,How to Get Ahead in Advertising (1989),genre,8,5102,Rookie of the Year (1993),False
+4605,How to Get Ahead in Advertising (1989),genre,9,95441,Ted (2012),False
+4605,How to Get Ahead in Advertising (1989),genre,10,74698,Tooth Fairy (2010),False
+4605,How to Get Ahead in Advertising (1989),tag,1,1546,Schizopolis (1996),False
+4605,How to Get Ahead in Advertising (1989),tag,2,6978,Slacker (1991),False
+4605,How to Get Ahead in Advertising (1989),tag,3,1162,"Ruling Class, The (1972)",False
+4605,How to Get Ahead in Advertising (1989),tag,4,2285,If.... (1968),False
+4605,How to Get Ahead in Advertising (1989),tag,5,112070,Maps to the Stars (2014),False
+4605,How to Get Ahead in Advertising (1989),tag,6,49359,Celine and Julie Go Boating (Celine et Julie vont en bateau) (1974),False
+4605,How to Get Ahead in Advertising (1989),tag,7,8872,"Dirty Shame, A (2004)",False
+4605,How to Get Ahead in Advertising (1989),tag,8,3038,"Face in the Crowd, A (1957)",False
+4605,How to Get Ahead in Advertising (1989),tag,9,7748,Pierrot le fou (1965),False
+4605,How to Get Ahead in Advertising (1989),tag,10,5940,Eating Raoul (1982),True
+4605,How to Get Ahead in Advertising (1989),subtitle,1,1202,Withnail & I (1987),True
+4605,How to Get Ahead in Advertising (1989),subtitle,2,117,"Young Poisoner's Handbook, The (1995)",False
+4605,How to Get Ahead in Advertising (1989),subtitle,3,90430,Carnage (2011),False
+4605,How to Get Ahead in Advertising (1989),subtitle,4,7046,"Witches of Eastwick, The (1987)",False
+4605,How to Get Ahead in Advertising (1989),subtitle,5,6807,Monty Python's The Meaning of Life (1983),False
+4605,How to Get Ahead in Advertising (1989),subtitle,6,142420,High Rise (2015),False
+4605,How to Get Ahead in Advertising (1989),subtitle,7,518,"Road to Wellville, The (1994)",False
+4605,How to Get Ahead in Advertising (1989),subtitle,8,5981,"Day of the Triffids, The (1962)",False
+4605,How to Get Ahead in Advertising (1989),subtitle,9,4909,"Incredible Shrinking Woman, The (1981)",False
+4605,How to Get Ahead in Advertising (1989),subtitle,10,6234,Equus (1977),False
+53460,Surf's Up (2007),reference,1,45431,Over the Hedge (2006),True
+53460,Surf's Up (2007),reference,2,40339,Chicken Little (2005),True
+53460,Surf's Up (2007),reference,3,62999,Madagascar: Escape 2 Africa (2008),True
+53460,Surf's Up (2007),reference,4,71264,Cloudy with a Chance of Meatballs (2009),True
+53460,Surf's Up (2007),reference,5,48414,Open Season (2006),True
+53460,Surf's Up (2007),reference,6,63859,Bolt (2008),True
+53460,Surf's Up (2007),reference,7,58299,Horton Hears a Who! (2008),True
+53460,Surf's Up (2007),reference,8,52287,Meet the Robinsons (2007),True
+53460,Surf's Up (2007),reference,9,32031,Robots (2005),True
+53460,Surf's Up (2007),reference,10,49274,Happy Feet (2006),True
+53460,Surf's Up (2007),genre,1,8934,Bebe's Kids (1992),False
+53460,Surf's Up (2007),genre,2,2354,"Rugrats Movie, The (1998)",False
+53460,Surf's Up (2007),genre,3,167620,Leap! (2016),False
+53460,Surf's Up (2007),genre,4,60487,"It's the Great Pumpkin, Charlie Brown (1966)",False
+53460,Surf's Up (2007),genre,5,79533,"Bugs Bunny / Road Runner Movie, The (a.k.a. The Great American Chase) (1979)",False
+53460,Surf's Up (2007),genre,6,164200,Storks (2016),False
+53460,Surf's Up (2007),genre,7,47264,Barnyard: The Original Party Animals (2006),False
+53460,Surf's Up (2007),genre,8,745,Wallace & Gromit: A Close Shave (1995),False
+53460,Surf's Up (2007),genre,9,3751,Chicken Run (2000),False
+53460,Surf's Up (2007),genre,10,86059,Hop (2011),False
+53460,Surf's Up (2007),tag,1,175281,Tour De Pharmacy (2017),False
+53460,Surf's Up (2007),tag,2,59721,"Grand, The (2007)",False
+53460,Surf's Up (2007),tag,3,138204,7 Days in Hell (2015),False
+53460,Surf's Up (2007),tag,4,27555,Fubar (2002),False
+53460,Surf's Up (2007),tag,5,6296,"Mighty Wind, A (2003)",False
+53460,Surf's Up (2007),tag,6,2718,Drop Dead Gorgeous (1999),False
+53460,Surf's Up (2007),tag,7,104883,"Conspiracy, The (2012)",False
+53460,Surf's Up (2007),tag,8,87867,Zookeeper (2011),False
+53460,Surf's Up (2007),tag,9,49220,For Your Consideration (2006),False
+53460,Surf's Up (2007),tag,10,4197,Real Life (1979),False
+53460,Surf's Up (2007),subtitle,1,96610,Looper (2012),False
+53460,Surf's Up (2007),subtitle,2,122900,Ant-Man (2015),False
+53460,Surf's Up (2007),subtitle,3,71535,Zombieland (2009),False
+53460,Surf's Up (2007),subtitle,4,104241,Kick-Ass 2 (2013),False
+53460,Surf's Up (2007),subtitle,5,144632,Back In Time (2015),False
+53460,Surf's Up (2007),subtitle,6,35957,Red Eye (2005),False
+53460,Surf's Up (2007),subtitle,7,71264,Cloudy with a Chance of Meatballs (2009),True
+53460,Surf's Up (2007),subtitle,8,72407,"Twilight Saga: New Moon, The (2009)",False
+53460,Surf's Up (2007),subtitle,9,3527,Predator (1987),False
+53460,Surf's Up (2007),subtitle,10,95510,"Amazing Spider-Man, The (2012)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,1,26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,2,91351,Asterix and the Big Fight (Astérix et le coup du menhir) (1989),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,3,26160,Asterix and the Gauls (Astérix le Gaulois) (1967),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,4,26565,Asterix in Britain (Astérix chez les Bretons) (1986),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,5,91353,Asterix in America (a.k.a Asterix Conquers America) (Astérix et les Indiens) (1994),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,6,26183,Asterix and Cleopatra (Astérix et Cléopâtre) (1968),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,7,36289,Asterix & Obelix vs. Caesar (Astérix et Obélix contre César) (1999),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,8,117545,Asterix: The Land of the Gods (Astérix: Le domaine des dieux) (2014),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,9,26340,"Twelve Tasks of Asterix, The (Les douze travaux d'Astérix) (1976)",True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),reference,10,27368,Asterix & Obelix: Mission Cleopatra (Astérix & Obélix: Mission Cléopâtre) (2002),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,1,4886,"Monsters, Inc. (2001)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,2,166461,Moana (2016),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,3,33463,DuckTales: The Movie - Treasure of the Lost Lamp (1990),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,4,65577,"Tale of Despereaux, The (2008)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,5,3754,"Adventures of Rocky and Bullwinkle, The (2000)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,6,1,Toy Story (1995),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,7,131248,Brother Bear 2 (2006),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,8,45074,"Wild, The (2006)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,9,3114,Toy Story 2 (1999),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),genre,10,114552,"Boxtrolls, The (2014)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,1,168418,The Boss Baby (2017),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,2,2142,"American Tail: Fievel Goes West, An (1991)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,3,145935,"Peanuts Movie, The (2015)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,4,135887,Minions (2015),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,5,163386,Winnie the Pooh and the Day of Concern (1972),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,6,47124,"Ant Bully, The (2006)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,7,93212,"Cat in Paris, A (Une vie de chat) (2010)",False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,8,103335,Despicable Me 2 (2013),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,9,86059,Hop (2011),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),tag,10,5218,Ice Age (2002),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,1,91353,Asterix in America (a.k.a Asterix Conquers America) (Astérix et les Indiens) (1994),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,2,26340,"Twelve Tasks of Asterix, The (Les douze travaux d'Astérix) (1976)",True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,3,112175,How to Train Your Dragon 2 (2014),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,4,91351,Asterix and the Big Fight (Astérix et le coup du menhir) (1989),True
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,5,1881,Quest for Camelot (1998),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,6,80615,Legend of the Guardians: The Owls of Ga'Hoole (2010),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,7,97665,Asterix & Obelix: God Save Britannia (Astérix et Obélix: Au service de Sa Majesté) (2012),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,8,50162,Arthur and the Invisibles (2007),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,9,91500,The Hunger Games (2012),False
+91355,Asterix and the Vikings (Astérix et les Vikings) (2006),subtitle,10,91386,Happy Feet Two (2011),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,1,91351,Asterix and the Big Fight (Astérix et le coup du menhir) (1989),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,2,91353,Asterix in America (a.k.a Asterix Conquers America) (Astérix et les Indiens) (1994),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,3,26160,Asterix and the Gauls (Astérix le Gaulois) (1967),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,4,26565,Asterix in Britain (Astérix chez les Bretons) (1986),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,5,26183,Asterix and Cleopatra (Astérix et Cléopâtre) (1968),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,6,91355,Asterix and the Vikings (Astérix et les Vikings) (2006),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,7,36289,Asterix & Obelix vs. Caesar (Astérix et Obélix contre César) (1999),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,8,26340,"Twelve Tasks of Asterix, The (Les douze travaux d'Astérix) (1976)",True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,9,27368,Asterix & Obelix: Mission Cleopatra (Astérix & Obélix: Mission Cléopâtre) (2002),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),reference,10,117545,Asterix: The Land of the Gods (Astérix: Le domaine des dieux) (2014),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,1,158428,Alvin and the Chipmunks: The Road Chip (2015),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,2,4990,Jimmy Neutron: Boy Genius (2001),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,3,135887,Minions (2015),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,4,5448,Hey Arnold! The Movie (2002),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,5,172547,Despicable Me 3 (2017),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,6,2141,"American Tail, An (1986)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,7,86298,Rio (2011),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,8,2355,"Bug's Life, A (1998)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,9,129370,"SpongeBob Movie: Sponge Out of Water, The (2015)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),genre,10,44022,Ice Age 2: The Meltdown (2006),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,1,4719,Osmosis Jones (2001),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,2,93212,"Cat in Paris, A (Une vie de chat) (2010)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,3,26340,"Twelve Tasks of Asterix, The (Les douze travaux d'Astérix) (1976)",True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,4,2800,Little Nemo: Adventures in Slumberland (1992),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,5,163386,Winnie the Pooh and the Day of Concern (1972),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,6,86059,Hop (2011),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,7,26183,Asterix and Cleopatra (Astérix et Cléopâtre) (1968),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,8,65577,"Tale of Despereaux, The (2008)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,9,47124,"Ant Bully, The (2006)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),tag,10,4519,"Land Before Time, The (1988)",False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,1,26160,Asterix and the Gauls (Astérix le Gaulois) (1967),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,2,117545,Asterix: The Land of the Gods (Astérix: Le domaine des dieux) (2014),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,3,26340,"Twelve Tasks of Asterix, The (Les douze travaux d'Astérix) (1976)",True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,4,97665,Asterix & Obelix: God Save Britannia (Astérix et Obélix: Au service de Sa Majesté) (2012),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,5,26183,Asterix and Cleopatra (Astérix et Cléopâtre) (1968),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,6,2728,Spartacus (1960),False
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,7,27368,Asterix & Obelix: Mission Cleopatra (Astérix & Obélix: Mission Cléopâtre) (2002),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,8,36289,Asterix & Obelix vs. Caesar (Astérix et Obélix contre César) (1999),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,9,91353,Asterix in America (a.k.a Asterix Conquers America) (Astérix et les Indiens) (1994),True
+26529,Asterix vs. Caesar (Astérix et la surprise de César) (1985),subtitle,10,26565,Asterix in Britain (Astérix chez les Bretons) (1986),True
+89190,Conan the Barbarian (2011),reference,1,93766,Wrath of the Titans (2012),True
+89190,Conan the Barbarian (2011),reference,2,90888,Immortals (2011),True
+89190,Conan the Barbarian (2011),reference,3,159690,Teenage Mutant Ninja Turtles: Out of the Shadows (2016),True
+89190,Conan the Barbarian (2011),reference,4,86835,Priest (2011),True
+89190,Conan the Barbarian (2011),reference,5,110968,Pompeii (2014),True
+89190,Conan the Barbarian (2011),reference,6,106491,47 Ronin (2013),True
+89190,Conan the Barbarian (2011),reference,7,113348,Teenage Mutant Ninja Turtles (2014),True
+89190,Conan the Barbarian (2011),reference,8,114795,Dracula Untold (2014),True
+89190,Conan the Barbarian (2011),reference,9,83480,Season of the Witch (2011),True
+89190,Conan the Barbarian (2011),reference,10,168498,Resident Evil: The Final Chapter (2017),True
+89190,Conan the Barbarian (2011),genre,1,2115,Indiana Jones and the Temple of Doom (1984),False
+89190,Conan the Barbarian (2011),genre,2,5898,"Sword and the Sorcerer, The (1982)",False
+89190,Conan the Barbarian (2011),genre,3,3153,"7th Voyage of Sinbad, The (1958)",False
+89190,Conan the Barbarian (2011),genre,4,69805,"Librarian, The: The Curse of the Judas Chalice (2008)",False
+89190,Conan the Barbarian (2011),genre,5,122926,Untitled Spider-Man Reboot (2017),False
+89190,Conan the Barbarian (2011),genre,6,3877,Supergirl (1984),False
+89190,Conan the Barbarian (2011),genre,7,393,Street Fighter (1994),False
+89190,Conan the Barbarian (2011),genre,8,44,Mortal Kombat (1995),False
+89190,Conan the Barbarian (2011),genre,9,106491,47 Ronin (2013),True
+89190,Conan the Barbarian (2011),genre,10,5039,Dragonslayer (1981),False
+89190,Conan the Barbarian (2011),tag,1,100163,Hansel & Gretel: Witch Hunters (2013),False
+89190,Conan the Barbarian (2011),tag,2,3997,Dungeons & Dragons (2000),False
+89190,Conan the Barbarian (2011),tag,3,119655,Seventh Son (2014),False
+89190,Conan the Barbarian (2011),tag,4,2193,Willow (1988),False
+89190,Conan the Barbarian (2011),tag,5,79139,"Sorcerer's Apprentice, The (2010)",False
+89190,Conan the Barbarian (2011),tag,6,1587,Conan the Barbarian (1982),False
+89190,Conan the Barbarian (2011),tag,7,118696,The Hobbit: The Battle of the Five Armies (2014),False
+89190,Conan the Barbarian (2011),tag,8,653,Dragonheart (1996),False
+89190,Conan the Barbarian (2011),tag,9,77540,Solomon Kane (2009),False
+89190,Conan the Barbarian (2011),tag,10,106489,"Hobbit: The Desolation of Smaug, The (2013)",False
+89190,Conan the Barbarian (2011),subtitle,1,106489,"Hobbit: The Desolation of Smaug, The (2013)",False
+89190,Conan the Barbarian (2011),subtitle,2,1587,Conan the Barbarian (1982),False
+89190,Conan the Barbarian (2011),subtitle,3,76175,Clash of the Titans (2010),False
+89190,Conan the Barbarian (2011),subtitle,4,55995,Beowulf (2007),False
+89190,Conan the Barbarian (2011),subtitle,5,4915,"Beastmaster, The (1982)",False
+89190,Conan the Barbarian (2011),subtitle,6,2140,"Dark Crystal, The (1982)",False
+89190,Conan the Barbarian (2011),subtitle,7,5540,Clash of the Titans (1981),False
+89190,Conan the Barbarian (2011),subtitle,8,152063,Gods of Egypt (2016),False
+89190,Conan the Barbarian (2011),subtitle,9,94480,The Scorpion King: Rise of a Warrior (2008),False
+89190,Conan the Barbarian (2011),subtitle,10,112911,Hercules (2014),False
+97168,Marley (2012),reference,1,81158,Restrepo (2010),True
+97168,Marley (2012),reference,2,137337,Amy (2015),True
+97168,Marley (2012),reference,3,86290,American: The Bill Hicks Story (2009),True
+97168,Marley (2012),reference,4,85394,Cave of Forgotten Dreams (2010),True
+97168,Marley (2012),reference,5,90863,George Harrison: Living in the Material World (2011),True
+97168,Marley (2012),reference,6,96488,Searching for Sugar Man (2012),True
+97168,Marley (2012),reference,7,127152,Going Clear: Scientology and the Prison of Belief (2015),True
+97168,Marley (2012),reference,8,85774,Senna (2010),True
+97168,Marley (2012),reference,9,77455,Exit Through the Gift Shop (2010),True
+97168,Marley (2012),reference,10,170357,Dave Chappelle: The Age of Spin (2017),True
+97168,Marley (2012),genre,1,8264,Grey Gardens (1975),False
+97168,Marley (2012),genre,2,97866,"Imposter, The (2012)",False
+97168,Marley (2012),genre,3,127164,"What Happened, Miss Simone? (2015)",False
+97168,Marley (2012),genre,4,8797,Salesman (1969),False
+97168,Marley (2012),genre,5,176423,Icarus (2017),False
+97168,Marley (2012),genre,6,8998,That's Entertainment (1974),False
+97168,Marley (2012),genre,7,27846,"Corporation, The (2003)",False
+97168,Marley (2012),genre,8,27873,Metallica: Some Kind of Monster (2004),False
+97168,Marley (2012),genre,9,77177,Wild China (2008),False
+97168,Marley (2012),genre,10,32582,"Wild Parrots of Telegraph Hill, The (2003)",False
+97168,Marley (2012),tag,1,2859,Stop Making Sense (1984),False
+97168,Marley (2012),tag,2,103107,20 Feet from Stardom (Twenty Feet from Stardom) (2013),False
+97168,Marley (2012),tag,3,5385,"Last Waltz, The (1978)",False
+97168,Marley (2012),tag,4,5820,Standing in the Shadows of Motown (2002),False
+97168,Marley (2012),tag,5,549,Thirty-Two Short Films About Glenn Gould (1993),False
+97168,Marley (2012),tag,6,1310,Hype! (1996),False
+97168,Marley (2012),tag,7,2677,Buena Vista Social Club (1999),False
+97168,Marley (2012),tag,8,4589,Eddie and the Cruisers (1983),False
+97168,Marley (2012),tag,9,346,Backbeat (1993),False
+97168,Marley (2012),tag,10,114066,"20,000 Days on Earth (2014)",False
+97168,Marley (2012),subtitle,1,38304,No Direction Home: Bob Dylan (2005),False
+97168,Marley (2012),subtitle,2,163949,The Beatles: Eight Days a Week - The Touring Years (2016),False
+97168,Marley (2012),subtitle,3,127164,"What Happened, Miss Simone? (2015)",False
+97168,Marley (2012),subtitle,4,4515,Imagine: John Lennon (1988),False
+97168,Marley (2012),subtitle,5,96488,Searching for Sugar Man (2012),True
+97168,Marley (2012),subtitle,6,106332,Muscle Shoals (2013),False
+97168,Marley (2012),subtitle,7,90863,George Harrison: Living in the Material World (2011),True
+97168,Marley (2012),subtitle,8,103107,20 Feet from Stardom (Twenty Feet from Stardom) (2013),False
+97168,Marley (2012),subtitle,9,26163,Don't Look Back (1967),False
+97168,Marley (2012),subtitle,10,49132,Shut Up & Sing (2006),False
+2006,"Mask of Zorro, The (1998)",reference,1,1608,Air Force One (1997),True
+2006,"Mask of Zorro, The (1998)",reference,2,1580,Men in Black (a.k.a. MIB) (1997),True
+2006,"Mask of Zorro, The (1998)",reference,3,2617,"Mummy, The (1999)",True
+2006,"Mask of Zorro, The (1998)",reference,4,1722,Tomorrow Never Dies (1997),True
+2006,"Mask of Zorro, The (1998)",reference,5,2353,Enemy of the State (1998),True
+2006,"Mask of Zorro, The (1998)",reference,6,1610,"Hunt for Red October, The (1990)",True
+2006,"Mask of Zorro, The (1998)",reference,7,1552,Con Air (1997),True
+2006,"Mask of Zorro, The (1998)",reference,8,2000,Lethal Weapon (1987),True
+2006,"Mask of Zorro, The (1998)",reference,9,1801,"Man in the Iron Mask, The (1998)",True
+2006,"Mask of Zorro, The (1998)",reference,10,2273,Rush Hour (1998),True
+2006,"Mask of Zorro, The (1998)",genre,1,79185,Knight and Day (2010),False
+2006,"Mask of Zorro, The (1998)",genre,2,4401,Donovan's Reef (1963),False
+2006,"Mask of Zorro, The (1998)",genre,3,4299,"Knight's Tale, A (2001)",False
+2006,"Mask of Zorro, The (1998)",genre,4,106542,Charlie Countryman (2013),False
+2006,"Mask of Zorro, The (1998)",genre,5,75805,"Bounty Hunter, The (2010)",False
+2006,"Mask of Zorro, The (1998)",genre,6,76293,Date Night (2010),False
+2006,"Mask of Zorro, The (1998)",genre,7,236,French Kiss (1995),False
+2006,"Mask of Zorro, The (1998)",genre,8,155509,Mr. Right (2016),False
+2006,"Mask of Zorro, The (1998)",genre,9,93326,This Means War (2012),False
+2006,"Mask of Zorro, The (1998)",genre,10,3705,Bird on a Wire (1990),False
+2006,"Mask of Zorro, The (1998)",tag,1,39435,"Legend of Zorro, The (2005)",False
+2006,"Mask of Zorro, The (1998)",tag,2,76175,Clash of the Titans (2010),False
+2006,"Mask of Zorro, The (1998)",tag,3,131714,Last Knights (2015),False
+2006,"Mask of Zorro, The (1998)",tag,4,3999,Vertical Limit (2000),False
+2006,"Mask of Zorro, The (1998)",tag,5,78041,Killers (2010),False
+2006,"Mask of Zorro, The (1998)",tag,6,6539,Pirates of the Caribbean: The Curse of the Black Pearl (2003),False
+2006,"Mask of Zorro, The (1998)",tag,7,4367,Lara Croft: Tomb Raider (2001),False
+2006,"Mask of Zorro, The (1998)",tag,8,64167,Dinotopia (2002),False
+2006,"Mask of Zorro, The (1998)",tag,9,7770,Treasure Island (1990),False
+2006,"Mask of Zorro, The (1998)",tag,10,2617,"Mummy, The (1999)",True
+2006,"Mask of Zorro, The (1998)",subtitle,1,39435,"Legend of Zorro, The (2005)",False
+2006,"Mask of Zorro, The (1998)",subtitle,2,2632,"Saragossa Manuscript, The (Rekopis znaleziony w Saragossie) (1965)",False
+2006,"Mask of Zorro, The (1998)",subtitle,3,59188,Viva Zapata! (1952),False
+2006,"Mask of Zorro, The (1998)",subtitle,4,8905,1492: Conquest of Paradise (1992),False
+2006,"Mask of Zorro, The (1998)",subtitle,5,552,"Three Musketeers, The (1993)",False
+2006,"Mask of Zorro, The (1998)",subtitle,6,115664,The Book of Life (2014),False
+2006,"Mask of Zorro, The (1998)",subtitle,7,1197,"Princess Bride, The (1987)",False
+2006,"Mask of Zorro, The (1998)",subtitle,8,31485,"Professionals, The (1966)",False
+2006,"Mask of Zorro, The (1998)",subtitle,9,8256,Queen Christina (1933),False
+2006,"Mask of Zorro, The (1998)",subtitle,10,2478,¡Three Amigos! (1986),False
+2329,American History X (1998),reference,1,2959,Fight Club (1999),True
+2329,American History X (1998),reference,2,2858,American Beauty (1999),True
+2329,American History X (1998),reference,3,296,Pulp Fiction (1994),True
+2329,American History X (1998),reference,4,4226,Memento (2000),True
+2329,American History X (1998),reference,5,318,"Shawshank Redemption, The (1994)",True
+2329,American History X (1998),reference,6,47,Seven (a.k.a. Se7en) (1995),True
+2329,American History X (1998),reference,7,4011,Snatch (2000),True
+2329,American History X (1998),reference,8,1089,Reservoir Dogs (1992),True
+2329,American History X (1998),reference,9,3949,Requiem for a Dream (2000),True
+2329,American History X (1998),reference,10,2571,"Matrix, The (1999)",True
+2329,American History X (1998),genre,1,36,Dead Man Walking (1995),False
+2329,American History X (1998),genre,2,6997,Hoffa (1992),False
+2329,American History X (1998),genre,3,2769,"Yards, The (2000)",False
+2329,American History X (1998),genre,4,103137,"Bling Ring, The (2013)",False
+2329,American History X (1998),genre,5,5563,City by the Sea (2002),False
+2329,American History X (1998),genre,6,3019,Drugstore Cowboy (1989),False
+2329,American History X (1998),genre,7,8495,Animal Factory (2000),False
+2329,American History X (1998),genre,8,5956,Gangs of New York (2002),False
+2329,American History X (1998),genre,9,55652,Scum (1979),False
+2329,American History X (1998),genre,10,31309,Rocco and His Brothers (Rocco e i suoi fratelli) (1960),False
+2329,American History X (1998),tag,1,7371,Dogville (2003),False
+2329,American History X (1998),tag,2,501,Naked (1993),False
+2329,American History X (1998),tag,3,3147,"Green Mile, The (1999)",False
+2329,American History X (1998),tag,4,1206,"Clockwork Orange, A (1971)",False
+2329,American History X (1998),tag,5,164949,The Salesman (2016),False
+2329,American History X (1998),tag,6,97,"Hate (Haine, La) (1995)",False
+2329,American History X (1998),tag,7,6291,Lilya 4-Ever (Lilja 4-ever) (2002),False
+2329,American History X (1998),tag,8,3498,Midnight Express (1978),False
+2329,American History X (1998),tag,9,318,"Shawshank Redemption, The (1994)",True
+2329,American History X (1998),tag,10,6301,Straw Dogs (1971),False
+2329,American History X (1998),subtitle,1,358,Higher Learning (1995),False
+2329,American History X (1998),subtitle,2,1609,187 (One Eight Seven) (1997),False
+2329,American History X (1998),subtitle,3,89337,"Interrupters, The (2011)",False
+2329,American History X (1998),subtitle,4,47423,Half Nelson (2006),False
+2329,American History X (1998),subtitle,5,34534,Four Brothers (2005),False
+2329,American History X (1998),subtitle,6,5954,25th Hour (2002),False
+2329,American History X (1998),subtitle,7,3509,Black and White (1999),False
+2329,American History X (1998),subtitle,8,1089,Reservoir Dogs (1992),True
+2329,American History X (1998),subtitle,9,6977,New Jack City (1991),False
+2329,American History X (1998),subtitle,10,170411,Dave Chappelle: Deep in the Heart of Texas (2017),False
+34336,Must Love Dogs (2005),reference,1,55732,Martian Child (2007),True
+34336,Must Love Dogs (2005),reference,2,8866,Wimbledon (2004),True
+34336,Must Love Dogs (2005),reference,3,42007,Rumor Has It... (2005),True
+34336,Must Love Dogs (2005),reference,4,36525,Just Like Heaven (2005),True
+34336,Must Love Dogs (2005),reference,5,44004,Failure to Launch (2006),True
+34336,Must Love Dogs (2005),reference,6,59333,Made of Honor (2008),True
+34336,Must Love Dogs (2005),reference,7,4823,Serendipity (2001),True
+34336,Must Love Dogs (2005),reference,8,31433,"Wedding Date, The (2005)",True
+34336,Must Love Dogs (2005),reference,9,38798,In Her Shoes (2005),True
+34336,Must Love Dogs (2005),reference,10,8362,Raising Helen (2004),True
+34336,Must Love Dogs (2005),genre,1,132660,Man Up (2015),False
+34336,Must Love Dogs (2005),genre,2,7,Sabrina (1995),False
+34336,Must Love Dogs (2005),genre,3,2266,"Butcher's Wife, The (1991)",False
+34336,Must Love Dogs (2005),genre,4,71668,Couples Retreat (2009),False
+34336,Must Love Dogs (2005),genre,5,2108,L.A. Story (1991),False
+34336,Must Love Dogs (2005),genre,6,70597,Gigantic (2008),False
+34336,Must Love Dogs (2005),genre,7,7084,"Play It Again, Sam (1972)",False
+34336,Must Love Dogs (2005),genre,8,4495,Crossing Delancey (1988),False
+34336,Must Love Dogs (2005),genre,9,7450,Laws of Attraction (2004),False
+34336,Must Love Dogs (2005),genre,10,74450,Valentine's Day (2010),False
+34336,Must Love Dogs (2005),tag,1,691,Mrs. Winterbourne (1996),False
+34336,Must Love Dogs (2005),tag,2,36525,Just Like Heaven (2005),True
+34336,Must Love Dogs (2005),tag,3,3270,"Cutting Edge, The (1992)",False
+34336,Must Love Dogs (2005),tag,4,252,I.Q. (1994),False
+34336,Must Love Dogs (2005),tag,5,42007,Rumor Has It... (2005),True
+34336,Must Love Dogs (2005),tag,6,597,Pretty Woman (1990),False
+34336,Must Love Dogs (2005),tag,7,605,One Fine Day (1996),False
+34336,Must Love Dogs (2005),tag,8,56949,27 Dresses (2008),False
+34336,Must Love Dogs (2005),tag,9,74,Bed of Roses (1996),False
+34336,Must Love Dogs (2005),tag,10,339,While You Were Sleeping (1995),False
+34336,Must Love Dogs (2005),subtitle,1,38798,In Her Shoes (2005),True
+34336,Must Love Dogs (2005),subtitle,2,90576,What's Your Number? (2011),False
+34336,Must Love Dogs (2005),subtitle,3,88163,"Crazy, Stupid, Love. (2011)",False
+34336,Must Love Dogs (2005),subtitle,4,50802,Because I Said So (2007),False
+34336,Must Love Dogs (2005),subtitle,5,105211,Enough Said (2013),False
+34336,Must Love Dogs (2005),subtitle,6,102993,"Way, Way Back, The (2013)",False
+34336,Must Love Dogs (2005),subtitle,7,372,Reality Bites (1994),False
+34336,Must Love Dogs (2005),subtitle,8,69757,(500) Days of Summer (2009),False
+34336,Must Love Dogs (2005),subtitle,9,2469,Peggy Sue Got Married (1986),False
+34336,Must Love Dogs (2005),subtitle,10,4890,Shallow Hal (2001),False
+33145,"Lot Like Love, A (2005)",reference,1,59421,What Happens in Vegas... (2008),True
+33145,"Lot Like Love, A (2005)",reference,2,58047,"Definitely, Maybe (2008)",True
+33145,"Lot Like Love, A (2005)",reference,3,49286,"Holiday, The (2006)",True
+33145,"Lot Like Love, A (2005)",reference,4,88179,One Day (2011),True
+33145,"Lot Like Love, A (2005)",reference,5,56941,P.S. I Love You (2007),True
+33145,"Lot Like Love, A (2005)",reference,6,6155,How to Lose a Guy in 10 Days (2003),True
+33145,"Lot Like Love, A (2005)",reference,7,86817,Something Borrowed (2011),True
+33145,"Lot Like Love, A (2005)",reference,8,84374,No Strings Attached (2011),True
+33145,"Lot Like Love, A (2005)",reference,9,52668,In the Land of Women (2007),True
+33145,"Lot Like Love, A (2005)",reference,10,5620,Sweet Home Alabama (2002),True
+33145,"Lot Like Love, A (2005)",genre,1,2506,"Other Sister, The (1999)",False
+33145,"Lot Like Love, A (2005)",genre,2,55705,Secret Sunshine (Milyang) (2007),False
+33145,"Lot Like Love, A (2005)",genre,3,56941,P.S. I Love You (2007),True
+33145,"Lot Like Love, A (2005)",genre,4,55261,"Heartbreak Kid, The (2007)",False
+33145,"Lot Like Love, A (2005)",genre,5,58418,Then She Found Me (2007),False
+33145,"Lot Like Love, A (2005)",genre,6,4555,Torch Song Trilogy (1988),False
+33145,"Lot Like Love, A (2005)",genre,7,48342,Conversations with Other Women (2005),False
+33145,"Lot Like Love, A (2005)",genre,8,4357,How to Marry a Millionaire (1953),False
+33145,"Lot Like Love, A (2005)",genre,9,50802,Because I Said So (2007),False
+33145,"Lot Like Love, A (2005)",genre,10,44864,Friends with Money (2006),False
+33145,"Lot Like Love, A (2005)",tag,1,115667,"Love, Rosie (2014)",False
+33145,"Lot Like Love, A (2005)",tag,2,74946,She's Out of My League (2010),False
+33145,"Lot Like Love, A (2005)",tag,3,69757,(500) Days of Summer (2009),False
+33145,"Lot Like Love, A (2005)",tag,4,36525,Just Like Heaven (2005),False
+33145,"Lot Like Love, A (2005)",tag,5,7255,Win a Date with Tad Hamilton! (2004),False
+33145,"Lot Like Love, A (2005)",tag,6,74154,When in Rome (2010),False
+33145,"Lot Like Love, A (2005)",tag,7,56908,Dedication (2007),False
+33145,"Lot Like Love, A (2005)",tag,8,605,One Fine Day (1996),False
+33145,"Lot Like Love, A (2005)",tag,9,67788,Confessions of a Shopaholic (2009),False
+33145,"Lot Like Love, A (2005)",tag,10,109853,Barefoot (2014),False
+33145,"Lot Like Love, A (2005)",subtitle,1,2567,EDtv (1999),False
+33145,"Lot Like Love, A (2005)",subtitle,2,57538,Over Her Dead Body (2008),False
+33145,"Lot Like Love, A (2005)",subtitle,3,98230,10 Years (2011),False
+33145,"Lot Like Love, A (2005)",subtitle,4,101260,StarStruck (2010),False
+33145,"Lot Like Love, A (2005)",subtitle,5,7366,Jersey Girl (2004),False
+33145,"Lot Like Love, A (2005)",subtitle,6,3825,Coyote Ugly (2000),False
+33145,"Lot Like Love, A (2005)",subtitle,7,7173,Along Came Polly (2004),False
+33145,"Lot Like Love, A (2005)",subtitle,8,2558,Forces of Nature (1999),False
+33145,"Lot Like Love, A (2005)",subtitle,9,1454,SubUrbia (1997),False
+33145,"Lot Like Love, A (2005)",subtitle,10,157268,Don't Think Twice (2016),False
+26119,"Naked Kiss, The (1964)",reference,1,7335,Pickup on South Street (1953),True
+26119,"Naked Kiss, The (1964)",reference,2,47306,"Canterbury Tale, A (1944)",True
+26119,"Naked Kiss, The (1964)",reference,3,42900,Cul-de-sac (1966),True
+26119,"Naked Kiss, The (1964)",reference,4,8786,Port of Shadows (Quai des brumes) (1938),True
+26119,"Naked Kiss, The (1964)",reference,5,8126,Shock Corridor (1963),True
+26119,"Naked Kiss, The (1964)",reference,6,8751,Gun Crazy (a.k.a. Deadly Is the Female) (1949),True
+26119,"Naked Kiss, The (1964)",reference,7,66547,Bigger Than Life (1956),True
+26119,"Naked Kiss, The (1964)",reference,8,6148,White Dog (1982),True
+26119,"Naked Kiss, The (1964)",reference,9,49355,"Bête humaine, La (1938)",True
+26119,"Naked Kiss, The (1964)",reference,10,36056,Man of the West (1958),True
+26119,"Naked Kiss, The (1964)",genre,1,2272,One True Thing (1998),False
+26119,"Naked Kiss, The (1964)",genre,2,173273,Wakefield (2017),False
+26119,"Naked Kiss, The (1964)",genre,3,3138,Stealing Home (1988),False
+26119,"Naked Kiss, The (1964)",genre,4,3141,"Two Jakes, The (1990)",False
+26119,"Naked Kiss, The (1964)",genre,5,128671,Timbuktu (2014),False
+26119,"Naked Kiss, The (1964)",genre,6,1840,He Got Game (1998),False
+26119,"Naked Kiss, The (1964)",genre,7,5772,My Dinner with André (1981),False
+26119,"Naked Kiss, The (1964)",genre,8,61937,Sawdust and Tinsel (Gycklarnas afton) (1953),False
+26119,"Naked Kiss, The (1964)",genre,9,61037,Silent Light (Stellet licht) (2007),False
+26119,"Naked Kiss, The (1964)",genre,10,3733,"Paper Chase, The (1973)",False
+26119,"Naked Kiss, The (1964)",tag,1,49355,"Bête humaine, La (1938)",True
+26119,"Naked Kiss, The (1964)",tag,2,3588,"King of Marvin Gardens, The (1972)",False
+26119,"Naked Kiss, The (1964)",tag,3,8848,"Vitelloni, I (a.k.a. The Young and the Passionate) (1953)",False
+26119,"Naked Kiss, The (1964)",tag,4,4433,Written on the Wind (1956),False
+26119,"Naked Kiss, The (1964)",tag,5,4687,Billy Liar (1963),False
+26119,"Naked Kiss, The (1964)",tag,6,8239,Viridiana (1961),False
+26119,"Naked Kiss, The (1964)",tag,7,7238,Ashes and Diamonds (Popiól i diament) (1958),False
+26119,"Naked Kiss, The (1964)",tag,8,7333,"Corbeau, Le (Raven, The) (1943)",False
+26119,"Naked Kiss, The (1964)",tag,9,5605,Ratcatcher (1999),False
+26119,"Naked Kiss, The (1964)",tag,10,3559,Limelight (1952),False
+26119,"Naked Kiss, The (1964)",subtitle,1,953,It's a Wonderful Life (1946),False
+26119,"Naked Kiss, The (1964)",subtitle,2,45335,Footlight Parade (1933),False
+26119,"Naked Kiss, The (1964)",subtitle,3,4474,Beaches (1988),False
+26119,"Naked Kiss, The (1964)",subtitle,4,910,Some Like It Hot (1959),False
+26119,"Naked Kiss, The (1964)",subtitle,5,4039,Annie (1982),False
+26119,"Naked Kiss, The (1964)",subtitle,6,34018,At the Circus (1939),False
+26119,"Naked Kiss, The (1964)",subtitle,7,6480,Thoroughly Modern Millie (1967),False
+26119,"Naked Kiss, The (1964)",subtitle,8,4954,Ocean's Eleven (a.k.a. Ocean's 11) (1960),False
+26119,"Naked Kiss, The (1964)",subtitle,9,4357,How to Marry a Millionaire (1953),False
+26119,"Naked Kiss, The (1964)",subtitle,10,4487,Cocktail (1988),False
+2178,Frenzy (1972),reference,1,2177,Family Plot (1976),True
+2178,Frenzy (1972),reference,2,2181,Marnie (1964),True
+2178,Frenzy (1972),reference,3,2183,"Man Who Knew Too Much, The (1956)",True
+2178,Frenzy (1972),reference,4,2176,Rope (1948),True
+2178,Frenzy (1972),reference,5,2204,Saboteur (1942),True
+2178,Frenzy (1972),reference,6,2187,Stage Fright (1950),True
+2178,Frenzy (1972),reference,7,2203,Shadow of a Doubt (1943),True
+2178,Frenzy (1972),reference,8,2202,Lifeboat (1944),True
+2178,Frenzy (1972),reference,9,2182,"Wrong Man, The (1956)",True
+2178,Frenzy (1972),reference,10,2210,Sabotage (1936),True
+2178,Frenzy (1972),genre,1,66156,"Escapist, The (2008)",False
+2178,Frenzy (1972),genre,2,131439,Kill Me Three Times (2014),False
+2178,Frenzy (1972),genre,3,1061,Sleepers (1996),False
+2178,Frenzy (1972),genre,4,99741,"Company You Keep, The (2012)",False
+2178,Frenzy (1972),genre,5,7321,Twisted (2004),False
+2178,Frenzy (1972),genre,6,3055,Felicia's Journey (1999),False
+2178,Frenzy (1972),genre,7,5282,High Crimes (2002),False
+2178,Frenzy (1972),genre,8,5564,Swimfan (2002),False
+2178,Frenzy (1972),genre,9,5949,Intact (Intacto) (2001),False
+2178,Frenzy (1972),genre,10,3203,Dead Calm (1989),False
+2178,Frenzy (1972),tag,1,115629,Marshland (2014),False
+2178,Frenzy (1972),tag,2,695,True Crime (1996),False
+2178,Frenzy (1972),tag,3,3055,Felicia's Journey (1999),False
+2178,Frenzy (1972),tag,4,1661,Switchback (1997),False
+2178,Frenzy (1972),tag,5,101360,"Call, The (2013)",False
+2178,Frenzy (1972),tag,6,7477,Eye See You (D-Tox) (2002),False
+2178,Frenzy (1972),tag,7,5570,Thesis (Tesis) (1996),False
+2178,Frenzy (1972),tag,8,4077,"With a Friend Like Harry... (Harry, un ami qui vous veut du bien) (2000)",False
+2178,Frenzy (1972),tag,9,2814,"Bat, The (1959)",False
+2178,Frenzy (1972),tag,10,22,Copycat (1995),False
+2178,Frenzy (1972),subtitle,1,8951,Vera Drake (2004),False
+2178,Frenzy (1972),subtitle,2,5013,Gosford Park (2001),False
+2178,Frenzy (1972),subtitle,3,8017,10 Rillington Place (1971),False
+2178,Frenzy (1972),subtitle,4,2210,Sabotage (1936),True
+2178,Frenzy (1972),subtitle,5,5120,Sleuth (1972),False
+2178,Frenzy (1972),subtitle,6,2209,Young and Innocent (1937),False
+2178,Frenzy (1972),subtitle,7,965,"39 Steps, The (1935)",False
+2178,Frenzy (1972),subtitle,8,1202,Withnail & I (1987),False
+2178,Frenzy (1972),subtitle,9,51255,Hot Fuzz (2007),False
+2178,Frenzy (1972),subtitle,10,5603,"Lavender Hill Mob, The (1951)",False
+2361,Pink Flamingos (1972),reference,1,4863,Female Trouble (1975),True
+2361,Pink Flamingos (1972),reference,2,7920,Desperate Living (1977),True
+2361,Pink Flamingos (1972),reference,3,5780,Polyester (1981),True
+2361,Pink Flamingos (1972),reference,4,3858,Cecil B. DeMented (2000),True
+2361,Pink Flamingos (1972),reference,5,2926,Hairspray (1988),True
+2361,Pink Flamingos (1972),reference,6,2282,Pecker (1998),True
+2361,Pink Flamingos (1972),reference,7,3676,Eraserhead (1977),True
+2361,Pink Flamingos (1972),reference,8,390,Faster Pussycat! Kill! Kill! (1965),True
+2361,Pink Flamingos (1972),reference,9,2076,Blue Velvet (1986),True
+2361,Pink Flamingos (1972),reference,10,5276,Crimes of Passion (1984),True
+2361,Pink Flamingos (1972),genre,1,176599,Naked (2017),False
+2361,Pink Flamingos (1972),genre,2,78209,Get Him to the Greek (2010),False
+2361,Pink Flamingos (1972),genre,3,2779,Heaven Can Wait (1978),False
+2361,Pink Flamingos (1972),genre,4,112788,Sex Tape (2014),False
+2361,Pink Flamingos (1972),genre,5,37384,Waiting... (2005),False
+2361,Pink Flamingos (1972),genre,6,1167,Dear God (1996),False
+2361,Pink Flamingos (1972),genre,7,3235,Where the Buffalo Roam (1980),False
+2361,Pink Flamingos (1972),genre,8,93831,American Reunion (American Pie 4) (2012),False
+2361,Pink Flamingos (1972),genre,9,1194,Cheech and Chong's Up in Smoke (1978),False
+2361,Pink Flamingos (1972),genre,10,40586,Calamari Union (1985),False
+2361,Pink Flamingos (1972),tag,1,4863,Female Trouble (1975),True
+2361,Pink Flamingos (1972),tag,2,7024,"Salo, or The 120 Days of Sodom (Salò o le 120 giornate di Sodoma) (1976)",False
+2361,Pink Flamingos (1972),tag,3,5780,Polyester (1981),True
+2361,Pink Flamingos (1972),tag,4,1483,Crash (1996),False
+2361,Pink Flamingos (1972),tag,5,2657,"Rocky Horror Picture Show, The (1975)",False
+2361,Pink Flamingos (1972),tag,6,2862,Caligula (1979),False
+2361,Pink Flamingos (1972),tag,7,8196,Beyond the Valley of the Dolls (1970),False
+2361,Pink Flamingos (1972),tag,8,5617,Secretary (2002),False
+2361,Pink Flamingos (1972),tag,9,8906,Cannibal Holocaust (1980),False
+2361,Pink Flamingos (1972),tag,10,3858,Cecil B. DeMented (2000),True
+2361,Pink Flamingos (1972),subtitle,1,4863,Female Trouble (1975),True
+2361,Pink Flamingos (1972),subtitle,2,129514,George Carlin: It's Bad for Ya! (2008),False
+2361,Pink Flamingos (1972),subtitle,3,2997,Being John Malkovich (1999),False
+2361,Pink Flamingos (1972),subtitle,4,180,Mallrats (1995),False
+2361,Pink Flamingos (1972),subtitle,5,5780,Polyester (1981),True
+2361,Pink Flamingos (1972),subtitle,6,73266,Youth in Revolt (2009),False
+2361,Pink Flamingos (1972),subtitle,7,48598,Infamous (2006),False
+2361,Pink Flamingos (1972),subtitle,8,45,To Die For (1995),False
+2361,Pink Flamingos (1972),subtitle,9,3422,She's Gotta Have It (1986),False
+2361,Pink Flamingos (1972),subtitle,10,6587,Gigli (2003),False

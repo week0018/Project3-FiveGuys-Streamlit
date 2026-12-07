@@ -1,0 +1,12 @@
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+# raw R export (intermediate, ~130 MB; rebuild with tools/build_data.py --export)
+tools/_export/
+# OS / editor / local artifacts
+.DS_Store
+Thumbs.db
+*.log
+# never commit secrets (the app needs none)
+.streamlit/secrets.toml

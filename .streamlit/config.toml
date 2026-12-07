@@ -1,0 +1,23 @@
+[server]
+# serves ./static at app/static/... (burger layers, logo) instead of inlining images
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#CC2027"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FA"
+textColor = "#202124"
+borderColor = "#E5E7EB"
+linkColor = "#CC2027"
+font = "Arial, 'Helvetica Neue', Helvetica, sans-serif"
+headingFontWeights = [800, 800, 700, 700, 700, 700]
+baseRadius = "10px"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FA"

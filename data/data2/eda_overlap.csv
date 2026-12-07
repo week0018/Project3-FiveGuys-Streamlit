@@ -1,0 +1,9 @@
+group,n
+All MovieLens movies,87585
+With a genre label,80505
+With subtitles,34290
+With tags,51323
+Genre + tag,48663
+Tag + subtitles,26552
+Genre + subtitles,33114
+Genre + tag + subtitles,25983

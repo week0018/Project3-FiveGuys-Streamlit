@@ -1,0 +1,18 @@
+{
+  "label": "main",
+  "like": "top25",
+  "user_weight": "sqrt",
+  "min_ratings": 100,
+  "min_user_ratings": 50,
+  "min_tags": 5,
+  "min_co": 10,
+  "n_population": 9737,
+  "n_query_selected": 3000,
+  "n_users": 128245,
+  "n_valid_all": 2954,
+  "n_valid_within_genre": 2939,
+  "tag_dims": 100,
+  "subtitle_dims": 100,
+  "main_k": 10,
+  "seed": 0
+}

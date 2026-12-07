@@ -1,0 +1,4 @@
+comparison,estimand,bootstrap_reps,seed,mean_difference,lower_95,upper_95,note
+Tag_N13 vs Genre,user-macro RMSE difference,2000,20261212,-0.0529012278937542,-0.0572275331802508,-0.048749174048109,Exploratory within-five-strata bootstrap; no multiplicity adjustment
+GenrePlusTag_N13 vs Genre,user-macro RMSE difference,2000,20261213,-0.0559125579937993,-0.0599091048532322,-0.0514512975440882,Exploratory within-five-strata bootstrap; no multiplicity adjustment
+GenrePlusTag_N13 vs Tag_N13,user-macro RMSE difference,2000,20261214,-0.00289116771771998,-0.00375313449098785,-0.00197212466264024,Exploratory within-five-strata bootstrap; no multiplicity adjustment
